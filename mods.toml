@@ -1,0 +1,21 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+[[mods]]
+modId="operationinventory"
+version="${file.jarVersion}"
+displayName="OperationInventory"
+authors="OperationInventory Team"
+description='''DayZ-inspired tactical grid inventory and HUD for Minecraft 1.20.1 Forge.'''
+[[dependencies.operationinventory]]
+modId="forge"
+mandatory=true
+versionRange="[47.3.0,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.operationinventory]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.20.2)"
+ordering="NONE"
+side="BOTH"

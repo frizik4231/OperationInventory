@@ -1,0 +1,65 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "fpvdrone:remote_control",
+      "required": false
+    },
+    {
+      "id": "fpvdrone:fpv_goggles",
+      "required": false
+    },
+    {
+      "id": "fpvdrone:battery",
+      "required": false
+    },
+    {
+      "id": "fpvdrone:battery_dji",
+      "required": false
+    },
+    {
+      "id": "fpvdrone:camera",
+      "required": false
+    },
+    {
+      "id": "fpvdrone:thermal",
+      "required": false
+    },
+    {
+      "id": "fpvdrone:dji_controller",
+      "required": false
+    },
+    {
+      "id": "fpvdrone:betaflight",
+      "required": false
+    },
+    {
+      "id": "fpvdrone:fuel_can",
+      "required": false
+    },
+    {
+      "id": "fpvdrone:antenna",
+      "required": false
+    },
+    {
+      "id": "skyfront:drone_detector",
+      "required": false
+    },
+    {
+      "id": "skyfront:fuel_canister",
+      "required": false
+    },
+    {
+      "id": "skyfront:reb",
+      "required": false
+    },
+    {
+      "id": "skyfront:launcher",
+      "required": false
+    },
+    {
+      "id": "skyfront:flamingo_launcher",
+      "required": false
+    }
+  ]
+}

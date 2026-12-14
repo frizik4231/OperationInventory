@@ -1,0 +1,9 @@
+{
+  "key.operationinventory.open": "Відкрити тактичний інвентар",
+  "key.categories.operationinventory": "OperationInventory",
+  "screen.operationinventory.title": "OPERATION INVENTORY",
+  "operationinventory.hud.health": "ЗДОРОВ’Я",
+  "operationinventory.hud.food": "ЇЖА",
+  "operationinventory.hud.stamina": "ВИТРИВАЛІСТЬ",
+  "operationinventory.hud.thirst": "СПРАГА"
+}

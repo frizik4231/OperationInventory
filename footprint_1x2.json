@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "fpvdrone:rocket_pod_mount",
+      "required": false
+    },
+    {
+      "id": "fpvdrone:electric_motor",
+      "required": false
+    },
+    {
+      "id": "fpvdrone:propeller",
+      "required": false
+    },
+    {
+      "id": "fpvdrone:processor",
+      "required": false
+    }
+  ]
+}

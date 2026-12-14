@@ -1,0 +1,73 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "fpvdrone:drone",
+      "required": false
+    },
+    {
+      "id": "fpvdrone:thermal_drone",
+      "required": false
+    },
+    {
+      "id": "fpvdrone:mavic_drone",
+      "required": false
+    },
+    {
+      "id": "fpvdrone:fp1_drone",
+      "required": false
+    },
+    {
+      "id": "fpvdrone:lytui_drone",
+      "required": false
+    },
+    {
+      "id": "fpvdrone:lancet51_drone",
+      "required": false
+    },
+    {
+      "id": "fpvdrone:orlan10_drone",
+      "required": false
+    },
+    {
+      "id": "skyfront:drone",
+      "required": false
+    },
+    {
+      "id": "skyfront:thermal_drone",
+      "required": false
+    },
+    {
+      "id": "skyfront:fpv_drone",
+      "required": false
+    },
+    {
+      "id": "skyfront:interceptor_drone",
+      "required": false
+    },
+    {
+      "id": "skyfront:thermal_interceptor_drone",
+      "required": false
+    },
+    {
+      "id": "skyfront:molniya_drone",
+      "required": false
+    },
+    {
+      "id": "skyfront:bayraktar_drone",
+      "required": false
+    },
+    {
+      "id": "skyfront:shahed_136",
+      "required": false
+    },
+    {
+      "id": "skyfront:jet_shahed",
+      "required": false
+    },
+    {
+      "id": "skyfront:flamingo",
+      "required": false
+    }
+  ]
+}
