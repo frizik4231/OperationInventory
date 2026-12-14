@@ -1,0 +1,54 @@
+name: Build mod
+
+on:
+  push:
+    branches: [ main, master ]
+    tags: [ 'v*' ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Restructure files
+        run: |
+          for f in *.java; do
+            [ -e "$f" ] || continue
+            pkg=$(grep -m1 '^package ' "$f" | sed 's/package \(.*\);.*/\1/' | tr -d '\r')
+            d="src/main/java/$(echo "$pkg" | tr . /)"
+            mkdir -p "$d"; mv "$f" "$d/"
+          done
+          mv_if() { if [ -f "$1" ]; then mkdir -p "$(dirname "$2")"; mv "$1" "$2"; fi; }
+          mv_if mods.toml src/main/resources/META-INF/mods.toml
+          mv_if pack.mcmeta src/main/resources/pack.mcmeta
+          mv_if en_us.json src/main/resources/assets/tacticalmilsimui/lang/en_us.json
+          mv_if uk_ua.json src/main/resources/assets/tacticalmilsimui/lang/uk_ua.json
+          find . -path ./.git -prune -o -type f -print | sort
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - uses: gradle/actions/setup-gradle@v3
+        with:
+          gradle-version: 8.8
+
+      - name: Build
+        run: gradle build --no-daemon
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: TacticalMilsimUI-jar
+          path: build/libs/*.jar
+
+      - name: Release
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: build/libs/*.jar
